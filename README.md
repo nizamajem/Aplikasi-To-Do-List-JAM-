@@ -45,6 +45,14 @@ docker build -t jam-backend .
 docker run -p 3000:3000 --env-file apps/backend/.env jam-backend
 ```
 
+## Docker Compose (backend + Postgres)
+Use the included `docker-compose.yml` to spin up Postgres and the backend together (frontend still runs via Expo).
+```bash
+# ensure apps/backend/.env exists (can copy from apps/backend/.env.example)
+docker-compose up --build
+# backend available on http://localhost:3003, Postgres on localhost:5432
+```
+
 ## Features
 - **Auth**: signup/login with JWT (email/password).
 - **Todos**: create/edit/delete, due date/time pickers, categories (work, sport, me time, etc.), completion state, per-user data in Postgres.
