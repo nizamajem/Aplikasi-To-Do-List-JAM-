@@ -1,0 +1,13 @@
+{
+  "name": "jam-todo-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/frontend",
+    "apps/backend"
+  ],
+  "scripts": {
+    "dev:backend": "cd apps/backend && bun run src/index.ts",
+    "dev:frontend": "cd apps/frontend && bunx expo start",
+    "lint": "echo \"Add linters later\""
+  }
+}

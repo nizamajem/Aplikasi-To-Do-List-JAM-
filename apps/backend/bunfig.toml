@@ -1,0 +1,3 @@
+name = "jam-backend"
+jsx = "react-jsx"
+entry = "src/index.ts"

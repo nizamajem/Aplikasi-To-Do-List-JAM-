@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "jam-frontend",
+    "slug": "jam-frontend",
+    "scheme": "jam",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "jsEngine": "hermes",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

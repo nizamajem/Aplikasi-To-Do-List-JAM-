@@ -1,0 +1,37 @@
+# Dependencies
+node_modules
+.expo
+.expo-shared
+
+# Builds / caches
+.turbo
+.next
+.parcel-cache
+.cache
+dist
+build
+.DS_Store
+
+# Env
+.env
+apps/backend/.env
+apps/frontend/.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+.idea
+.vscode
+
+# OS
+Thumbs.db
+ehthumbs.db
+
+# Expo web
+.expo/packager-info.json
+.expo/settings.json
+.expo/web/cache
